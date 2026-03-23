@@ -1,5 +1,5 @@
-import type { FC } from "react"
+import type { FC } from 'react';
 
-export const Samples:FC = () => {  
-    return <p>Samples</p>
-}
+export const Samples: FC = () => {
+  return <p>Samples</p>;
+};
